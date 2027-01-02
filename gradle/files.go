@@ -10,6 +10,7 @@ import (
 	cp "github.com/otiai10/copy"
 )
 
+// TODO: don't copy dist or run and alike
 func makeMovePath(name string, dir bool, target string, srcPath string, groupPath string) string {
 	var path string
 	if dir {
