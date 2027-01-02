@@ -9,6 +9,8 @@ import (
 	"github.com/flatmod/flatmod/modfile"
 )
 
+// TODO: add gradle tasks for plugin
+
 type Config struct {
 	DuplicateStrategies map[string]string `json:"duplicateStrategies"`
 
